@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accessible Form Example</title>
+</head>
+
+<body>
+
+<header>
+<nav aria-label="Main navigation">
+<ul>
+<li><a href="#" aria-current="page">Home</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Services</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+
+<h1>Contact Us</h1>
+
+<p id="form-instructions">
+Please fill out the form below.
+</p>
+
+<form aria-describedby="form-instructions">
+
+<div>
+<label for="name">Name</label>
+<input id="name" name="name" type="text" required>
+</div>
+
+<div>
+<label for="email">Email</label>
+<input id="email" name="email" type="email" required aria-describedby="email-help">
+<p id="email-help">Example: name@email.com</p>
+</div>
+
+<div>
+<label for="message">Message</label>
+<textarea id="message" name="message" rows="5" required></textarea>
+</div>
+
+<button type="submit" aria-label="Send message">
+Send Message
+</button>
+
+<p aria-live="polite"></p>
+
+</form>
+
+</main>
+
+</body>
+</html>
